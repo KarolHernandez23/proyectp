@@ -61,7 +61,7 @@ if uploaded_file:
                 col3.metric("Porcentaje de anomalías", f"{percent_anom:.2f}%")
 
                 # --- Mostrar tabla con colores ---
-                st.write("### 📋 Detalle de registros")
+                st.write("###  Detalle de registros")
                 df_styled = df.style.apply(
                     lambda x: ["background-color: #ffcccc" if v == "Anómala" else "" for v in x["Anomalía"]],
                     axis=1
