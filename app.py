@@ -48,7 +48,7 @@ if uploaded_file:
 
                 # --- Resultados ---
                 st.success("✅ Análisis completado")
-                st.write("### 📈 Resultados generales:")
+                st.write("###  Resultados generales:")
 
                 total = len(df)
                 anom_count = (df["Anomalía"] == "Anómala").sum()
